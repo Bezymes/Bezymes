@@ -2,7 +2,7 @@
  
 I earned the Microsoft Office Specialist certification for PowerPoint 2019.
  
-![Microsoft Office Specialist certificate for PowerPoint 2019 Associate](certificate.png)
+![Microsoft Office Specialist certificate for PowerPoint 2019 Associate](PowerPoint 2019 Associate.png)
  
 | Detail | |
 |---|---|
